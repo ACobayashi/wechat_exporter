@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 虚拟环境
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 输出文件
+output/
+*.txt
+*.html
+*.json
+*.xlsx
+*.csv
+
+# 配置文件（保留示例）
+config/config.json
+
+# 日志文件
+*.log
+
+# 数据库文件
+*.db
+*.db-shm
+*.db-wal
+
+# 密钥文件
+*.key
+
+# 临时文件
+tmp/
+temp/
+.cache/
+
+# 微信数据（不要提交到版本控制）
+WeChat Files/
